@@ -42,12 +42,18 @@ subtitle: Our latest research
 </div>
 
 {% assign years = site.data.publications | map: "year" | uniq | sort | reverse %}
+{% assign type_order = "conference,journal,book-chapter,preprint" | split: "," %}
 
 {% for year in years %}
   {% assign year_pubs = site.data.publications | where: "year", year %}
+  {% assign sorted_pubs = "" | split: "" %}
+  {% for t in type_order %}
+    {% assign type_pubs = year_pubs | where: "type", t %}
+    {% assign sorted_pubs = sorted_pubs | concat: type_pubs %}
+  {% endfor %}
   <section class="aix-filter-section" id="year-{{ year }}">
     <h2 class="aix-year">{{ year }}</h2>
-    {% for pub in year_pubs %}
+    {% for pub in sorted_pubs %}
       {% assign tags_lc = pub.tags | join: "," | downcase %}
       {% assign domains_lc = pub.domain | join: "," | downcase %}
       {% capture search_blob %}{{ pub.title }} {{ pub.authors }} {{ pub.venue }}{% endcapture %}

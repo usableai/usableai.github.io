@@ -27,6 +27,12 @@
   group: active
   image: /assets/img/profile-ali.jpg
 
+- slug: anna
+  name: "Anna Bakidou"
+  role: "Postdoctoral Researcher"
+  group: active
+  image: /assets/img/profile-anna.jpg
+
 - slug: arsham
   name: "Arsham Khoee"
   role: "PhD Student"
@@ -41,15 +47,6 @@
   image: /assets/img/profile-erik.jpg
   bio_link: /members/erik
 
-- slug: falk
-  name: "Falk Dippel"
-  role: "Collaborator"
-  group: active
-  image: /assets/img/profile-falk.jpg
-  bio_link: /members/falk
-  affiliation: "Sahlgrenska University Hospital"
-  affiliation_link: "https://www.sahlgrenska.se/en/"
-
 - slug: josie
   name: "Josie Harrison"
   role: "PhD Student"
@@ -63,6 +60,12 @@
   group: active
   image: /assets/img/profile-robert.jpg
   external_link: "http://www.robertfeldt.net/"
+
+- slug: xiangyu
+  name: "Xiangyu Wang"
+  role: "Postdoctoral Researcher"
+  group: active
+  image: /assets/img/profile-xiangyu.jpg
 
 - slug: zhixing
   name: "Zhixing Li"

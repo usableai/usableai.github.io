@@ -1,14 +1,5 @@
 # AIXLab@Chalmers publications.
 #
-# Filtering rule: this list contains only publications where at least one current
-# or alumni AIXLab member besides Yinan Yu is a co-author. Members matched:
-#   Robert Feldt, Arsham (Gholamzadeh) Khoee, Ali Rahimi, Erik Aerts,
-#   Josie Harrison, Shuai Wang (alumna), Zhixing Li, Falk Dippel.
-#
-# 38 entries authored solely by Yinan (together with external collaborators)
-# were excluded by this rule. They remain on Yinan's personal page:
-#   https://yinan16.github.io/
-#
 # Fields: year, title, authors, venue, volume, pages, doi, url (optional),
 #         type (journal|conference|preprint|book-chapter),
 #         tags[], domain[], group_authors[] (AIXLab members among authors).
@@ -25,6 +16,17 @@
   group_authors: ["Zhixing Li", "Yinan Yu"]
 
 # --- Journals ---
+- year: 2026
+  title: "Large Language Models Aligned With Medical Experts on Established Topics but Were Less Aligned on Emerging or Debated Topics in Posterolateral Corner Treatment: An Artificial Intelligence-Augmented Delphi Study"
+  authors: "Yinan Yu, Luke V. Tollefson, Robert F. LaPrade, Jorge Chahla, Felix C. Oettl, Kristian Samuelsson, Robert Feldt"
+  venue: "Arthroscopy, Sports Medicine, and Rehabilitation"
+  pages: "e70086"
+  doi: "10.1002/ars2.70086"
+  type: "journal"
+  tags: ["LLM"]
+  domain: ["Healthcare & Medicine"]
+  group_authors: ["Yinan Yu", "Robert Feldt"]
+
 - year: 2026
   title: "Recognizing as-built building materials: a systematic mapping study"
   authors: "Josie Harrison, Yinan Yu, Alexander Hollberg"
@@ -91,6 +93,39 @@
   group_authors: ["Shuai Wang", "Yinan Yu"]
 
 # --- Preprints ---
+- year: 2026
+  title: "Build or Adopt? Custom-Built vs. General-Purpose LLM Agent Harnesses for Automotive GUI Testing"
+  authors: "Arsham Gholamzadeh Khoee, Ruyu Fu, Jiaqi Wei, Ruikun Deng, Robert Feldt, Dhasarathy Parthasarathy, Yinan Yu"
+  venue: "arXiv preprint"
+  volume: "abs/2610.33636"
+  doi: "10.48550/arXiv.2610.33636"
+  type: "preprint"
+  tags: ["LLM", "Software Engineering"]
+  domain: ["Automotive"]
+  group_authors: ["Arsham Gholamzadeh Khoee", "Robert Feldt", "Yinan Yu"]
+
+- year: 2026
+  title: "Development of tools for all-cause mortality prediction in heart failure patients: a systematic review"
+  authors: "Erik Aerts, Annika Rosengren, Martin Lindgren, Martin Adiels, Yinan Yu, Helen Sjöland"
+  venue: "arXiv preprint"
+  volume: "abs/2611.03665"
+  doi: "10.48550/arXiv.2611.03665"
+  type: "preprint"
+  tags: ["ML/DL"]
+  domain: ["Healthcare & Medicine"]
+  group_authors: ["Erik Aerts", "Yinan Yu"]
+
+- year: 2026
+  title: "AI-based detection of worsening heart failure from low-resolution telemonitoring data"
+  authors: "Erik Aerts, Yinan Yu, Annika Rosengren, Michael Fu, Martin Lindgren, Falk Dippel, Martin Adiels, Helen Sjöland"
+  venue: "arXiv preprint"
+  volume: "abs/2609.29742"
+  doi: "10.48550/arXiv.2609.29742"
+  type: "preprint"
+  tags: ["ML/DL"]
+  domain: ["Healthcare & Medicine"]
+  group_authors: ["Erik Aerts", "Yinan Yu"]
+
 - year: 2026
   title: "Topology-Aware Reasoning over Incomplete Knowledge Graph with Graph-Based Soft Prompting"
   authors: "Shuai Wang, Xixi Wang, Yinan Yu"
@@ -194,7 +229,7 @@
   type: "preprint"
   tags: ["ML/DL", "LLM"]
   domain: ["Healthcare & Medicine"]
-  group_authors: ["Yinan Yu", "Falk Dippel"]
+  group_authors: ["Yinan Yu"]
 
 - year: 2025
   title: "Predicting one-year clinical instability and mortality in heart failure patients using sequence modeling"
@@ -205,7 +240,7 @@
   type: "preprint"
   tags: ["ML/DL"]
   domain: ["Healthcare & Medicine"]
-  group_authors: ["Falk Dippel", "Yinan Yu", "Erik Aerts"]
+  group_authors: ["Yinan Yu", "Erik Aerts"]
 
 # === 2024 ===
 # --- Journals ---
