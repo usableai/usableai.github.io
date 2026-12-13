@@ -1,17 +1,22 @@
 ---
 layout: page
-title: AIXLab@Chalmers
-subtitle: Co-creating <em>usable</em> AI
+title: Multimodal Situation Awareness and Reasoning toward World Modeling
+subtitle: '<span class="aix-subtitle">From fundamental research to <em>real-world impact</em></span>'
 ---
 
 <section class="aix-hero">
   <span class="aix-hero__eyebrow">Research lab · Chalmers University of Technology · Since 2023</span>
-  <h1 class="aix-hero__title">We build AI systems that are <em>usable</em> in the real world.</h1>
   <p class="aix-hero__lede">
-    AIXLab is a research lab at the Department of Computer Science and Engineering,
-    Chalmers University of Technology. We develop and validate machine learning and
-    multimodal AI systems that integrate domain knowledge and are deployed in practice
-    across healthcare, automotive, transport, and sustainable construction.
+    The ability to reason about the world, predict how it may change, and anticipate the consequences of different actions requires an understanding of how the world works. In AI, this understanding can be represented through a world model that captures the relationships, interactions, and underlying principles governing how the world evolves.
+  </p>
+  <p class="aix-hero__lede">
+    Multimodal perception provides a foundation for developing this understanding by integrating different forms of information, such as images, text, audio, and sensor measurements. Comprehending what these observations mean and projecting how a situation may evolve also require the integration of knowledge and rules, including physical laws, domain-specific principles, and relationships between entities and events.
+  </p>
+  <p class="aix-hero__lede">
+    At AIXLab, we develop methods for multimodal perception, including representation learning, multimodal fusion, and spatial and temporal understanding. We also investigate how knowledge and rules can be represented, learned, and integrated into AI systems to enable reasoning, prediction, and decision-making in complex and dynamic environments, particularly when observations are incomplete, uncertain, or contradictory.
+  </p>
+  <p class="aix-hero__lede">
+    Through close collaboration with partners in healthcare, transportation, manufacturing, and emergency response, we evaluate our methods in real-world settings, investigate their generalizability across domains, and translate fundamental research into practical applications with societal and industrial impact. Our goal is to enable AI systems to continually refine their understanding of the world by discovering new knowledge, testing their assumptions, and learning from their interactions with the environment.
   </p>
 </section>
 
@@ -31,7 +36,7 @@ subtitle: Co-creating <em>usable</em> AI
       </p>
       <p class="aix-project-card__desc" style="font-size:.95rem">
         {% case domain %}
-          {% when "Situation Awareness" %}Digital twins, vision-language models, and decision support for safety-critical operations.
+          {% when "Emergency Management" %}Digital twins and decision support for emergency response and situational awareness.
           {% when "Healthcare & Medicine" %}LLM-based clinical decision support and AI-driven telemonitoring for heart failure care.
           {% when "Automotive" %}Foundation models for vehicle behavior, LLMs for automotive software engineering.
           {% when "Transport & Infrastructure" %}Inclusive mobility, digital twins of transport systems, pavement maintenance.

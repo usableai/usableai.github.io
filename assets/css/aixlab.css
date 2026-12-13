@@ -99,6 +99,17 @@ p { margin-bottom: 1rem; }
   font-size: 1.02rem;
   margin-top: .2rem;
 }
+.intro-header .page-heading .aix-subtitle {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: 1.45rem;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+  color: var(--text);
+}
+.intro-header .page-heading .aix-subtitle em {
+  font-style: italic;
+  color: var(--accent);
+}
 
 /* --- Footer --- */
 footer {

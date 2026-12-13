@@ -21,11 +21,7 @@ subtitle: "The people behind AIXLab ♥"
 </p>
 
 <p>
-  Inside the lab, we support each other and invest in strong personal connections.
-  Every PhD student owns their research product that they can be proud of. We give each other room to think, and help
-  each other grow as researchers and as people. Independent and critical thinking is
-  essential: we expect everyone to form their own views, question assumptions
-  (including ours), and revise those views when the evidence calls for it.
+  At AIXLab, we support one another and invest in building strong personal connections. We give each other room to think and help one another grow, both as researchers and as people. Every PhD student takes ownership of their research, with the freedom to shape its direction and the support to produce work they can be proud of. Independent and critical thinking are central to our lab culture. We expect everyone to form their own views, question assumptions (particularly our own), and remain open to evidence that challenges their thinking.
 </p>
 
 <p>
