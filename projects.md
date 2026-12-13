@@ -17,15 +17,15 @@ subtitle: Research projects at AIXLab
     <span class="aix-filter-row__label">Role</span>
     <button class="aix-chip is-active" data-filter="role" data-value="">All</button>
     <button class="aix-chip" data-filter="role" data-value="host">PI</button>
-    <button class="aix-chip" data-filter="role" data-value="technical-host">Chalmers PI</button>
+    <button class="aix-chip" data-filter="role" data-value="technical-host">Co-PI</button>
     <button class="aix-chip" data-filter="role" data-value="participant">Participant</button>
   </div>
 </div>
 
-{% assign domain_order = "Situation Awareness,Healthcare & Medicine,Automotive,Industry & Manufacturing,Transport & Infrastructure,Building,Sustainability" | split: "," %}
+{% assign domain_order = "Emergency Management,Healthcare & Medicine,Automotive,Industry & Manufacturing,Transport & Infrastructure,Building,Sustainability" | split: "," %}
 
 {% for domain in domain_order %}
-  {% assign domain_projects = site.data.projects | where: "domain", domain %}
+  {% assign domain_projects = site.data.projects | where: "domain", domain | sort: "years" | reverse %}
   {% if domain_projects.size > 0 %}
     <section class="aix-filter-section" id="{{ domain | slugify }}">
       <h2 class="aix-section-title" style="margin-top:2.5rem">{{ domain }}</h2>
@@ -51,7 +51,7 @@ subtitle: Research projects at AIXLab
               {% endif %}
               {% case project.role %}
                 {% when "host" %}<span class="aix-pill">PI</span>
-                {% when "technical-host" %}<span class="aix-pill">Chalmers PI</span>
+                {% when "technical-host" %}<span class="aix-pill">Co-PI</span>
                 {% when "participant" %}<span class="aix-pill aix-pill--muted">Participant</span>
               {% endcase %}
               {% if project.hiring %}{% if project.hiring_url %}<a class="aix-pill aix-pill--warn" href="{{ project.hiring_url }}">Hiring →</a>{% else %}<span class="aix-pill aix-pill--warn">Hiring</span>{% endif %}{% endif %}

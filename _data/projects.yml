@@ -4,22 +4,14 @@
 #         hiring (bool, optional), hiring_url (optional, makes the Hiring pill a link),
 #         domain, description, url (optional).
 
-# === Situation Awareness ===
+# === Emergency Management ===
 - title: "NaviGateAI: An Interoperable Digital Twin Decision Support Platform for Emergency Response and Situational Awareness"
   years: "2026–2028"
   funder: "VINNOVA"
   status: "active"
   role: "host"
-  domain: "Situation Awareness"
+  domain: "Emergency Management"
   description: "Building an interoperable digital twin decision support platform for emergency response and situational awareness."
-
-- title: "Spatial Reasoning of Vision Language Models"
-  years: "2025–2030"
-  funder: ""
-  status: "active"
-  role: "host"
-  domain: "Situation Awareness"
-  description: "Investigating and improving spatial reasoning capabilities in vision language models."
 
 # === Healthcare & Medicine ===
 - title: "SafeHelper: LLM-Powered Multimodal Systems for Human-Centric Safety-Critical Decision-Making"
@@ -63,12 +55,20 @@
   domain: "Automotive"
   description: "Adapting large language models for automotive software engineering tasks and workflows."
 
+- title: "Automated Continuous Learning for Customer Adaptions of Heavy Road Transports enabled by LEO connectivity"
+  years: "2026–2029"
+  funder: "VINNOVA (FFI)"
+  status: "active"
+  role: "technical-host"
+  domain: "Automotive"
+  description: "Automated continuous learning from real-world heavy-vehicle data, orchestrated by AI agents that select the data to process, transfer, and learn from under limited compute and terrestrial or satellite connectivity. With Volvo Technology."
+  url: "https://www.vinnova.se/en/p/automated-continuous-learning-for-customer-adaptions-of-heavy-road-transports-enabled-by-leo-connectivity-"
+
 - title: "Agentic AI for Automated Research"
   years: "2026–2029"
   funder: "VINNOVA"
   status: "active"
   role: "technical-host"
-  hiring: true
   domain: "Automotive"
   description: "Using agentic AI systems to automate the research process, with target applications in deep learning design for robotic perception systems and system-level code generation."
 
