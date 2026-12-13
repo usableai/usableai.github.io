@@ -4,6 +4,18 @@
 #         type (journal|conference|preprint|book-chapter),
 #         tags[], domain[], group_authors[] (AIXLab members among authors).
 
+# === 2027 ===
+# --- Conferences ---
+- year: 2027
+  title: "Build or Adopt? Custom-Built vs. General-Purpose LLM Agent Harnesses for Automotive GUI Testing"
+  authors: "Arsham Gholamzadeh Khoee, Ruyu Fu, Jiaqi Wei, Ruikun Deng, Robert Feldt, Dhasarathy Parthasarathy, Yinan Yu"
+  venue: "IEEE/ACM 49th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP 2027)"
+  doi: "10.48550/arXiv.2610.33636"
+  type: "conference"
+  tags: ["LLM", "Software Engineering"]
+  domain: ["Automotive"]
+  group_authors: ["Arsham Gholamzadeh Khoee", "Robert Feldt", "Yinan Yu"]
+
 # === 2026 ===
 - year: 2026
   title: "From Hallucination to Grounding: Diagnosing Visual Spatial Intelligence via CRISP"
@@ -16,6 +28,30 @@
   group_authors: ["Zhixing Li", "Yinan Yu"]
 
 # --- Journals ---
+- year: 2026
+  title: "Mapping sustainability in higher education: a natural language processing analysis of student theses"
+  authors: "Mattias Sundemo, Åsa Löfgren, Yinan Yu, Samuel Scheidegger"
+  venue: "Higher Education"
+  volume: "92(1)"
+  pages: "121-143"
+  doi: "10.1007/s10734-025-01526-9"
+  type: "journal"
+  tags: ["NLP"]
+  domain: ["Sustainability"]
+  group_authors: ["Yinan Yu"]
+
+- year: 2026
+  title: "GPT-4 outperforms junior expert physical therapists in sports medicine rehabilitation: an evaluation of AI response quality and adaptiveness"
+  authors: "Eric Hamrin Senorski, Ramana Piussi, Janina Kaarre, Robert Feldt, Kate E. Webster, Martin Hägglund, Rebecca Hamrin Senorski, Johan Högberg, Yinan Yu, Kristian Samuelsson"
+  venue: "Frontiers in Rehabilitation Sciences"
+  volume: "7"
+  pages: "1853016"
+  doi: "10.3389/fresc.2026.1853016"
+  type: "journal"
+  tags: ["LLM"]
+  domain: ["Healthcare & Medicine"]
+  group_authors: ["Robert Feldt", "Yinan Yu"]
+
 - year: 2026
   title: "Large Language Models Aligned With Medical Experts on Established Topics but Were Less Aligned on Emerging or Debated Topics in Posterolateral Corner Treatment: An Artificial Intelligence-Augmented Delphi Study"
   authors: "Yinan Yu, Luke V. Tollefson, Robert F. LaPrade, Jorge Chahla, Felix C. Oettl, Kristian Samuelsson, Robert Feldt"
@@ -59,7 +95,7 @@
   url: "https://arxiv.org/abs/2511.00067"
   type: "conference"
   tags: ["VLM", "Multimodal Learning", "Computer Vision"]
-  domain: ["Situation Awareness"]
+  domain: []
   group_authors: ["Zhixing Li", "Arsham Gholamzadeh Khoee", "Yinan Yu"]
 
 - year: 2026
@@ -93,17 +129,6 @@
   group_authors: ["Shuai Wang", "Yinan Yu"]
 
 # --- Preprints ---
-- year: 2026
-  title: "Build or Adopt? Custom-Built vs. General-Purpose LLM Agent Harnesses for Automotive GUI Testing"
-  authors: "Arsham Gholamzadeh Khoee, Ruyu Fu, Jiaqi Wei, Ruikun Deng, Robert Feldt, Dhasarathy Parthasarathy, Yinan Yu"
-  venue: "arXiv preprint"
-  volume: "abs/2610.33636"
-  doi: "10.48550/arXiv.2610.33636"
-  type: "preprint"
-  tags: ["LLM", "Software Engineering"]
-  domain: ["Automotive"]
-  group_authors: ["Arsham Gholamzadeh Khoee", "Robert Feldt", "Yinan Yu"]
-
 - year: 2026
   title: "Development of tools for all-cause mortality prediction in heart failure patients: a systematic review"
   authors: "Erik Aerts, Annika Rosengren, Martin Lindgren, Martin Adiels, Yinan Yu, Helen Sjöland"
@@ -150,6 +175,18 @@
 
 # === 2025 ===
 # --- Journals ---
+- year: 2025
+  title: "Artificial intelligence agents in orthopaedics: Concepts, capabilities and the road ahead"
+  authors: "Felix C. Oettl, James A. Pruneski, Bálint Zsidai, Yinan Yu, Ting Cong, Robert Feldt, Philipp W. Winkler, Michael T. Hirschmann, Kristian Samuelsson, ESSKA Artificial Intelligence Working Group"
+  venue: "Knee Surgery, Sports Traumatology, Arthroscopy"
+  volume: "33(12)"
+  pages: "4475-4483"
+  doi: "10.1002/ksa.70109"
+  type: "journal"
+  tags: ["LLM"]
+  domain: ["Healthcare & Medicine"]
+  group_authors: ["Yinan Yu", "Robert Feldt"]
+
 - year: 2025
   title: "Deep learning-based Scalable Image-to-3D Facade Parser for generating thermal 3D building models"
   authors: "Yinan Yu, Alex Gonzalez-Caceres, Samuel Scheidegger, Sanjay Somanath, Alexander Hollberg"
